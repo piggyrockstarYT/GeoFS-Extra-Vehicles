@@ -1,5 +1,14 @@
 {
   "Aircraft": [
+        {
+      "name": "Lockheed C-5B Galaxy",
+      "author": "piggyrockstarYT",
+      "url": "https://" + "https://githubusercontent.com",
+      "id": 24,
+      "mpid": 24,
+      "mp": "yellow",
+      "ls": 0
+    },
     {
       "name": "McDonnell Douglas MD-11",
       "author": "ADSB",
